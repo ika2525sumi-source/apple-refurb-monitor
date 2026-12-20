@@ -1,2 +1,2 @@
 # apple-refurb-monitor
-公式M4製品の監視通知
+Apple公式Mac mini ,Mac studio M4 製品の監視Discord通知
